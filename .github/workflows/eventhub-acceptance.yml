@@ -1,5 +1,4 @@
 name: EventHub acceptance
-run-name: EventHub acceptance ${{ inputs.sample }}
 
 "on":
   workflow_dispatch:
