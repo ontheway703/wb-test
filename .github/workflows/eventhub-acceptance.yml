@@ -1,0 +1,20 @@
+name: EventHub acceptance
+run-name: EventHub acceptance ${{ inputs.sample }}
+
+"on":
+  workflow_dispatch:
+    inputs:
+      sample:
+        description: Acceptance sample identifier
+        required: true
+        type: string
+
+permissions: {}
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Print completion
+        run: printf '%s\n' 'EventHub acceptance'
